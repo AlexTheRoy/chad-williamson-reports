@@ -4,78 +4,153 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/Chad-Williamson-Campaign-Overview-Since-Launch-11-20-26.html",
+      "destination": "/Chad-Williamson-Campaign-Overview-Since-Launch-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chad-Williamson-Campaign-Overview-Since-Launch-11-20-26",
+      "destination": "/Chad-Williamson-Campaign-Overview-Since-Launch-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chad-Williamson-Auto-Campaign-Performance-Since-Launch-11-20-26.html",
+      "destination": "/Chad-Williamson-Auto-Campaign-Performance-Since-Launch-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chad-Williamson-Auto-Campaign-Performance-Since-Launch-11-20-26",
+      "destination": "/Chad-Williamson-Auto-Campaign-Performance-Since-Launch-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chad-Williamson-Home-Campaign-Performance-Since-Launch-11-20-26.html",
+      "destination": "/Chad-Williamson-Home-Campaign-Performance-Since-Launch-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chad-Williamson-Home-Campaign-Performance-Since-Launch-11-20-26",
+      "destination": "/Chad-Williamson-Home-Campaign-Performance-Since-Launch-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chad-Williamson-Monthly-Sales-by-Source-11-20-26.html",
+      "destination": "/Chad-Williamson-Monthly-Sales-by-Source-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chad-Williamson-Monthly-Sales-by-Source-11-20-26",
+      "destination": "/Chad-Williamson-Monthly-Sales-by-Source-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chad-Williamson-Source-ZIP-Sales-11-20-26.html",
+      "destination": "/Chad-Williamson-Source-ZIP-Sales-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chad-Williamson-Source-ZIP-Sales-11-20-26",
+      "destination": "/Chad-Williamson-Source-ZIP-Sales-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chad-Williamson-Lead-to-Sale-Gap-Analysis-11-20-26.html",
+      "destination": "/Chad-Williamson-Lead-to-Sale-Gap-Analysis-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chad-Williamson-Lead-to-Sale-Gap-Analysis-11-20-26",
+      "destination": "/Chad-Williamson-Lead-to-Sale-Gap-Analysis-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chad-Williamson-Inbound-Call-Review-11-20-26.html",
+      "destination": "/Chad-Williamson-Inbound-Call-Review-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chad-Williamson-Inbound-Call-Review-11-20-26",
+      "destination": "/Chad-Williamson-Inbound-Call-Review-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Chad-Williamson-ZIP-Sales-11-20-26.csv",
+      "destination": "/Chad-Williamson-ZIP-Sales-12-03-26.csv",
+      "permanent": false
+    },
+    {
       "source": "/Chad-Williamson-Campaign-Overview-Since-Launch-11-06-26.html",
-      "destination": "/Chad-Williamson-Campaign-Overview-Since-Launch-11-20-26",
+      "destination": "/Chad-Williamson-Campaign-Overview-Since-Launch-12-03-26",
       "permanent": false
     },
     {
       "source": "/Chad-Williamson-Campaign-Overview-Since-Launch-11-06-26",
-      "destination": "/Chad-Williamson-Campaign-Overview-Since-Launch-11-20-26",
+      "destination": "/Chad-Williamson-Campaign-Overview-Since-Launch-12-03-26",
       "permanent": false
     },
     {
       "source": "/Chad-Williamson-Auto-Campaign-Performance-Since-Launch-11-06-26.html",
-      "destination": "/Chad-Williamson-Auto-Campaign-Performance-Since-Launch-11-20-26",
+      "destination": "/Chad-Williamson-Auto-Campaign-Performance-Since-Launch-12-03-26",
       "permanent": false
     },
     {
       "source": "/Chad-Williamson-Auto-Campaign-Performance-Since-Launch-11-06-26",
-      "destination": "/Chad-Williamson-Auto-Campaign-Performance-Since-Launch-11-20-26",
+      "destination": "/Chad-Williamson-Auto-Campaign-Performance-Since-Launch-12-03-26",
       "permanent": false
     },
     {
       "source": "/Chad-Williamson-Home-Campaign-Performance-Since-Launch-11-06-26.html",
-      "destination": "/Chad-Williamson-Home-Campaign-Performance-Since-Launch-11-20-26",
+      "destination": "/Chad-Williamson-Home-Campaign-Performance-Since-Launch-12-03-26",
       "permanent": false
     },
     {
       "source": "/Chad-Williamson-Home-Campaign-Performance-Since-Launch-11-06-26",
-      "destination": "/Chad-Williamson-Home-Campaign-Performance-Since-Launch-11-20-26",
+      "destination": "/Chad-Williamson-Home-Campaign-Performance-Since-Launch-12-03-26",
       "permanent": false
     },
     {
       "source": "/Chad-Williamson-Monthly-Sales-by-Source-11-06-26.html",
-      "destination": "/Chad-Williamson-Monthly-Sales-by-Source-11-20-26",
+      "destination": "/Chad-Williamson-Monthly-Sales-by-Source-12-03-26",
       "permanent": false
     },
     {
       "source": "/Chad-Williamson-Monthly-Sales-by-Source-11-06-26",
-      "destination": "/Chad-Williamson-Monthly-Sales-by-Source-11-20-26",
+      "destination": "/Chad-Williamson-Monthly-Sales-by-Source-12-03-26",
       "permanent": false
     },
     {
       "source": "/Chad-Williamson-Source-ZIP-Sales-11-06-26.html",
-      "destination": "/Chad-Williamson-Source-ZIP-Sales-11-20-26",
+      "destination": "/Chad-Williamson-Source-ZIP-Sales-12-03-26",
       "permanent": false
     },
     {
       "source": "/Chad-Williamson-Source-ZIP-Sales-11-06-26",
-      "destination": "/Chad-Williamson-Source-ZIP-Sales-11-20-26",
+      "destination": "/Chad-Williamson-Source-ZIP-Sales-12-03-26",
       "permanent": false
     },
     {
       "source": "/Chad-Williamson-Lead-to-Sale-Gap-Analysis-11-06-26.html",
-      "destination": "/Chad-Williamson-Lead-to-Sale-Gap-Analysis-11-20-26",
+      "destination": "/Chad-Williamson-Lead-to-Sale-Gap-Analysis-12-03-26",
       "permanent": false
     },
     {
       "source": "/Chad-Williamson-Lead-to-Sale-Gap-Analysis-11-06-26",
-      "destination": "/Chad-Williamson-Lead-to-Sale-Gap-Analysis-11-20-26",
+      "destination": "/Chad-Williamson-Lead-to-Sale-Gap-Analysis-12-03-26",
       "permanent": false
     },
     {
       "source": "/Chad-Williamson-Inbound-Call-Review-11-06-26.html",
-      "destination": "/Chad-Williamson-Inbound-Call-Review-11-20-26",
+      "destination": "/Chad-Williamson-Inbound-Call-Review-12-03-26",
       "permanent": false
     },
     {
       "source": "/Chad-Williamson-Inbound-Call-Review-11-06-26",
-      "destination": "/Chad-Williamson-Inbound-Call-Review-11-20-26",
+      "destination": "/Chad-Williamson-Inbound-Call-Review-12-03-26",
       "permanent": false
     },
     {
       "source": "/Chad-Williamson-ZIP-Sales-11-06-26.csv",
-      "destination": "/Chad-Williamson-ZIP-Sales-11-20-26.csv",
+      "destination": "/Chad-Williamson-ZIP-Sales-12-03-26.csv",
       "permanent": false
     }
   ],
